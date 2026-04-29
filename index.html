@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My English Learning Site</title>
+</head>
+<body>
+  <h1>Welcome to my English site 💅</h1>
+  <p>Learn English and practice essays here!</p>
+
+  <button onclick="generateTopic()">Get Essay Topic</button>
+  <p id="topic"></p>
+
+  <script>
+    function generateTopic() {
+      const topics = [
+        "Do you agree or disagree: Social media is harmful?",
+        "Should students wear uniforms?",
+        "Is online learning better than offline?",
+        "Do grades define intelligence?"
+      ];
+      document.getElementById("topic").innerText =
+        topics[Math.floor(Math.random() * topics.length)];
+    }
+  </script>
+</body>
+</html>
